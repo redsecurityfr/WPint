@@ -1,5 +1,6 @@
 ![Logo du projet](https://github.com/redsecurityfr/WPint/blob/main/WPINT.png)
 
+[Roso.info](https://roso.info/) is an Open Source Intelligence (OSINT) search tool used to look up digital footprints from publicly available data
 
 # WPInt - OSINT WordPress
 
